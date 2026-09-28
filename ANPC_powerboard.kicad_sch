@@ -264,7 +264,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sub_sheet2.kicad_sch"
+		(property "Sheetfile" "switches.kicad_sch"
 			(at 102.87 107.0106 0)
 			(show_name no)
 			(do_not_autoplace no)
