@@ -121,7 +121,32 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "ANPC_powerboard.kicad_pcb",
+        "open": false,
+        "window": {
+          "display": 0,
+          "maximized": false,
+          "pos_x": 0,
+          "pos_y": 0,
+          "size_x": 3840,
+          "size_y": 2088
+        }
+      },
+      {
+        "name": "ANPC_powerboard.kicad_sch",
+        "open": false,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": -11,
+          "pos_y": -11,
+          "size_x": 3862,
+          "size_y": 2110
+        }
+      }
+    ]
   },
   "schematic": {
     "hierarchy_collapsed": [],
